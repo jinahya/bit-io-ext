@@ -92,8 +92,8 @@ class DecimalTest {
     @Test
     void parseRejectsInvalidStrings() {
         for (final String string : new String[]{"", "+", ".", "1..2", "1e", "1e+", "e1", "1 ", " 1", "1x", "NaNx",
-                                                "Infinit",
-                                                "1E99999999999999999999", "1E2147483648"}) {
+                "Infinit",
+                "1E99999999999999999999", "1E2147483648"}) {
             assertThrows(IllegalArgumentException.class, () -> Decimal.parse(string), string);
         }
         assertThrows(NullPointerException.class, () -> Decimal.parse(null));

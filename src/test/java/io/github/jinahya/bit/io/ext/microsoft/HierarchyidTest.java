@@ -38,8 +38,9 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * Tests {@link Hierarchyid} against [MS-SSCLRT] section 2.2 (HIERARCHYID Structure) and section 3.2 (its examples).
  *
- * @see <a href="https://learn.microsoft.com/en-us/openspecs/sql_server_protocols/ms-ssclrt/77460aa9-8c2f-4449-a65e-1d649ebd77fa">
- * [MS-SSCLRT]</a>
+ * @see <a
+ *         href="https://learn.microsoft.com/en-us/openspecs/sql_server_protocols/ms-ssclrt/77460aa9-8c2f-4449-a65e-1d649ebd77fa">
+ *         [MS-SSCLRT]</a>
  */
 class HierarchyidTest {
 

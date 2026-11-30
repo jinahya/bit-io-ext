@@ -38,8 +38,9 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 /**
  * Tests {@link MicrosoftGuidBytes}.
  *
- * @see <a href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dtyp/001eec5a-7f8b-4293-9e21-ca349392db40">
- * [MS-DTYP] 2.3.4.2 GUID--Packet Representation</a>
+ * @see <a
+ *         href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dtyp/001eec5a-7f8b-4293-9e21-ca349392db40">
+ *         [MS-DTYP] 2.3.4.2 GUID--Packet Representation</a>
  */
 class MicrosoftGuidBytesTest {
 

@@ -44,7 +44,7 @@ import java.util.Objects;
  * the sign, the kind, and the payload of a NaN.</p>
  *
  * @see <a href="https://github.com/mongodb/specifications/blob/master/source/bson-decimal128/decimal128.md">BSON
- * Decimal128</a>
+ *         Decimal128</a>
  * @see <a href="https://bsonspec.org/spec.html">BSON Specification</a>
  */
 public final class BsonDecimal128

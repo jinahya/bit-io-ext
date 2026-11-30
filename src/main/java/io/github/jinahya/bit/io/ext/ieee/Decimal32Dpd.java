@@ -28,14 +28,14 @@ import com.github.jinahya.bit.io.BitWriter;
 import java.io.IOException;
 
 /**
- * A codec for the IEEE 754 {@code decimal32} interchange format with its coefficient in Densely Packed Decimal
- * (DPD); 32 bits of a sign, a 5-bit combination field, a 6-bit exponent continuation, and 20 bits of
- * coefficient continuation.
+ * A codec for the IEEE 754 {@code decimal32} interchange format with its coefficient in Densely Packed Decimal (DPD);
+ * 32 bits of a sign, a 5-bit combination field, a 6-bit exponent continuation, and 20 bits of coefficient
+ * continuation.
  *
  * <p>A finite value holds up to 7 coefficient digits and an exponent between {@code -101} and
- * {@code 90}, both inclusive. Writing never rounds or clamps; a value out of these ranges, or a NaN whose payload
- * has more than 6 digits, is rejected with an {@link IllegalArgumentException}. Reading accepts every
- * encoding, including non-canonical declets.</p>
+ * {@code 90}, both inclusive. Writing never rounds or clamps; a value out of these ranges, or a NaN whose payload has
+ * more than 6 digits, is rejected with an {@link IllegalArgumentException}. Reading accepts every encoding, including
+ * non-canonical declets.</p>
  *
  * @see <a href="https://speleotrove.com/decimal/dbspec.html">Decimal Encoding Specification</a>
  */

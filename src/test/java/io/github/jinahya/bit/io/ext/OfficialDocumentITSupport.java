@@ -99,8 +99,8 @@ public abstract class OfficialDocumentITSupport {
     }
 
     /**
-     * Downloads specified binary source, such as an archive of test vectors, only if {@link #liveSources() live
-     * checks} are enabled.
+     * Downloads specified binary source, such as an archive of test vectors, only if {@link #liveSources() live checks}
+     * are enabled.
      *
      * @param url      the URL of the source.
      * @param maxBytes the maximum number of bytes to download.

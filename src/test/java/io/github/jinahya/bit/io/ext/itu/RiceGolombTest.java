@@ -20,10 +20,10 @@ package io.github.jinahya.bit.io.ext.itu;
  * #L%
  */
 
-import io.github.jinahya.bit.io.ext.ietf.RiceFLAC;
 import com.github.jinahya.bit.io.BitOutput;
 import com.github.jinahya.bit.io.DefaultBitOutput;
 import com.github.jinahya.bit.io.StreamByteOutput;
+import io.github.jinahya.bit.io.ext.ietf.RiceFLAC;
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;
 import org.junit.jupiter.api.Test;

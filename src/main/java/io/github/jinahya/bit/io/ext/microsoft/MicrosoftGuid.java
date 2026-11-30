@@ -37,8 +37,9 @@ import java.util.UUID;
  * <p>For the GUID {@code 01234567-89ab-cdef-0123-456789abcdef}, the wire bytes are
  * {@code 67452301ab89efcd0123456789abcdef}.</p>
  *
- * @see <a href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dtyp/001eec5a-7f8b-4293-9e21-ca349392db40">
- * [MS-DTYP] 2.3.4.2 GUID--Packet Representation</a>
+ * @see <a
+ *         href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dtyp/001eec5a-7f8b-4293-9e21-ca349392db40">
+ *         [MS-DTYP] 2.3.4.2 GUID--Packet Representation</a>
  * @see MicrosoftGuidBytes
  */
 public final class MicrosoftGuid

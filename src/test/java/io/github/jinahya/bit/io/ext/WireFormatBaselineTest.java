@@ -178,7 +178,7 @@ class WireFormatBaselineTest {
         addLong("rice-flac-0", RiceFLAC.of(0), RiceFLAC.of(0), 2L);
         addObject("uuid-rfc9562", UuidRfc9562Bytes.INSTANCE, UuidRfc9562Bytes.INSTANCE,
                   new byte[]{0x01, 0x23, 0x45, 0x67, (byte) 0x89, (byte) 0xab, (byte) 0xcd, (byte) 0xef,
-                             0x01, 0x23, 0x45, 0x67, (byte) 0x89, (byte) 0xab, (byte) 0xcd, (byte) 0xef});
+                          0x01, 0x23, 0x45, 0x67, (byte) 0x89, (byte) 0xab, (byte) 0xcd, (byte) 0xef});
         // --------------------------------------------------------------------------------------- ext.ieee
         for (final String value : new String[]{"-7.50", "1234567", "1E-101", "NaN12", "-sNaN", "Infinity"}) {
             addObject("decimal32-" + value, Decimal32Dpd.INSTANCE, Decimal32Dpd.INSTANCE, Decimal.parse(value));
@@ -191,7 +191,7 @@ class WireFormatBaselineTest {
         }
         // ------------------------------------------------------------------------------------ ext.mongodb
         for (final String value : new String[]{"1E+3", "-0", "Infinity", "-NaN",
-                                               "1234567890123456789012345678901234"}) {
+                "1234567890123456789012345678901234"}) {
             addObject("bson-decimal128-" + value, BsonDecimal128.INSTANCE, BsonDecimal128.INSTANCE,
                       Decimal.parse(value));
         }

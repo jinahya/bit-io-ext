@@ -20,13 +20,13 @@ package io.github.jinahya.bit.io.ext.ietf;
  * #L%
  */
 
-import io.github.jinahya.bit.io.ext.itu.GolombJPEGLS;
 import com.github.jinahya.bit.io.BitInput;
 import com.github.jinahya.bit.io.BitOutput;
 import com.github.jinahya.bit.io.DefaultBitInput;
 import com.github.jinahya.bit.io.DefaultBitOutput;
 import com.github.jinahya.bit.io.StreamByteInput;
 import com.github.jinahya.bit.io.StreamByteOutput;
+import io.github.jinahya.bit.io.ext.itu.GolombJPEGLS;
 
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;

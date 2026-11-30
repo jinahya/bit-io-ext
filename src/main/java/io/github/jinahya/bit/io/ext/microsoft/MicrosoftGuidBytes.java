@@ -30,8 +30,8 @@ import java.io.IOException;
 import java.util.Objects;
 
 /**
- * A codec for Microsoft GUID values in their 16-octet packet representation: {@code Data1} (4 octets), {@code Data2}
- * (2 octets), and {@code Data3} (2 octets) in little-endian byte order, followed by the 8 single-octet elements of
+ * A codec for Microsoft GUID values in their 16-octet packet representation: {@code Data1} (4 octets), {@code Data2} (2
+ * octets), and {@code Data3} (2 octets) in little-endian byte order, followed by the 8 single-octet elements of
  * {@code Data4} in order.
  *
  * <p>Values read and written are in RFC 9562 canonical byte order, as {@link UuidRfc9562Bytes} reads and writes
@@ -39,8 +39,9 @@ import java.util.Objects;
  * {@code 01234567-89ab-cdef-0123-456789abcdef}, the canonical bytes are {@code 0123456789abcdef0123456789abcdef} and
  * the wire bytes are {@code 67452301ab89efcd0123456789abcdef}.</p>
  *
- * @see <a href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dtyp/001eec5a-7f8b-4293-9e21-ca349392db40">
- * [MS-DTYP] 2.3.4.2 GUID--Packet Representation</a>
+ * @see <a
+ *         href="https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dtyp/001eec5a-7f8b-4293-9e21-ca349392db40">
+ *         [MS-DTYP] 2.3.4.2 GUID--Packet Representation</a>
  * @see UuidRfc9562Bytes
  */
 public final class MicrosoftGuidBytes

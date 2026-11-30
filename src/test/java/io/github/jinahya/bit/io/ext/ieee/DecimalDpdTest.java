@@ -41,7 +41,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * Tests {@link Decimal32Dpd}, {@link Decimal64Dpd}, and {@link Decimal128Dpd}.
  *
- * <p>The vectors are from the General Decimal Arithmetic testcases ({@code dsEncode.decTest}, {@code ddEncode.decTest},
+ * <p>The vectors are from the General Decimal Arithmetic testcases ({@code dsEncode.decTest},
+ * {@code ddEncode.decTest},
  * {@code dqEncode.decTest}), cited by their testcase ids; {@code DecimalDpdIT} runs all of them with the
  * {@code live-sources} profile.</p>
  *

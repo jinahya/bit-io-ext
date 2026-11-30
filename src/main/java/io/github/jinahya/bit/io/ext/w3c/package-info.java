@@ -1,6 +1,6 @@
 /**
- * Defines codecs for formats published by the World Wide Web Consortium (W3C); e.g., the LEB128 integers of
- * the WebAssembly Core Specification.
+ * Defines codecs for formats published by the World Wide Web Consortium (W3C); e.g., the LEB128 integers of the
+ * WebAssembly Core Specification.
  *
  * @see <a href="https://www.w3.org/TR/wasm-core/">WebAssembly Core Specification</a>
  */

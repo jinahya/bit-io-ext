@@ -1,6 +1,6 @@
 /**
- * Defines codecs for formats published by the ITU Telecommunication Standardization Sector (ITU-T); e.g.,
- * X.690 (ASN.1 BER/DER), H.264 and H.265 (Exp-Golomb codes), and T.87 (JPEG-LS).
+ * Defines codecs for formats published by the ITU Telecommunication Standardization Sector (ITU-T); e.g., X.690 (ASN.1
+ * BER/DER), H.264 and H.265 (Exp-Golomb codes), and T.87 (JPEG-LS).
  *
  * @see <a href="https://www.itu.int/en/ITU-T/publications/Pages/recs.aspx">ITU-T Recommendations</a>
  */

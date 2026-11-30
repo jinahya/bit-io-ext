@@ -1,9 +1,10 @@
 /**
- * Defines codecs for formats published by Microsoft as Open Specifications; e.g., [MS-SSCLRT]: Microsoft SQL Server
- * CLR Types Serialization Formats.
+ * Defines codecs for formats published by Microsoft as Open Specifications; e.g., [MS-SSCLRT]: Microsoft SQL Server CLR
+ * Types Serialization Formats.
  *
- * @see <a href="https://learn.microsoft.com/en-us/openspecs/sql_server_protocols/ms-ssclrt/77460aa9-8c2f-4449-a65e-1d649ebd77fa">
- * [MS-SSCLRT]: Microsoft SQL Server CLR Types Serialization Formats</a>
+ * @see <a
+ *         href="https://learn.microsoft.com/en-us/openspecs/sql_server_protocols/ms-ssclrt/77460aa9-8c2f-4449-a65e-1d649ebd77fa">
+ *         [MS-SSCLRT]: Microsoft SQL Server CLR Types Serialization Formats</a>
  */
 package io.github.jinahya.bit.io.ext.microsoft;
 

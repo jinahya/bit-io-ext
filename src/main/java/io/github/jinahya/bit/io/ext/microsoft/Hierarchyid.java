@@ -40,7 +40,8 @@ import java.util.Objects;
  * sequence of integers; e.g., {@code /}, {@code /1/}, {@code /0.3.-7/}, {@code /1/3/}.
  *
  * <p>The binary form is the one [MS-SSCLRT] section 2.2 describes. Each integer of a label is one level,
- * <code>L<sub>i</sub> O<sub>i</sub> F<sub>i</sub></code>: a prefix selecting a range, the offset from the range's lower
+ * <code>L<sub>i</sub> O<sub>i</sub> F<sub>i</sub></code>: a prefix selecting a range, the offset from the range's
+ * lower
  * limit with its anti-ambiguity bits, and a bit which is {@code 1} when the integer ends its label (a <em>real</em>
  * level) and {@code 0} when a dot follows it (a <em>fake</em> level, which holds the integer plus one). Zero bits pad
  * the levels to a whole byte. The root is the empty binary string.</p>
@@ -51,10 +52,11 @@ import java.util.Objects;
  *
  * <p>Instances compare as SQL Server compares the values, in depth-first order, by their binary forms.</p>
  *
- * @see <a href="https://learn.microsoft.com/en-us/openspecs/sql_server_protocols/ms-ssclrt/77460aa9-8c2f-4449-a65e-1d649ebd77fa">
- * [MS-SSCLRT]: Microsoft SQL Server CLR Types Serialization Formats</a>
+ * @see <a
+ *         href="https://learn.microsoft.com/en-us/openspecs/sql_server_protocols/ms-ssclrt/77460aa9-8c2f-4449-a65e-1d649ebd77fa">
+ *         [MS-SSCLRT]: Microsoft SQL Server CLR Types Serialization Formats</a>
  * @see <a href="https://learn.microsoft.com/en-us/sql/t-sql/data-types/hierarchyid-data-type-method-reference">
- * hierarchyid data type method reference</a>
+ *         hierarchyid data type method reference</a>
  */
 public final class Hierarchyid
         implements Comparable<Hierarchyid> {

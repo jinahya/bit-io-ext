@@ -1,6 +1,6 @@
 /**
- * Defines codecs for formats published by the Internet Engineering Task Force (IETF) as RFCs; e.g.,
- * RFC 8949 (CBOR), RFC 7541 (HPACK), RFC 9639 (FLAC), and RFC 9562 (UUID).
+ * Defines codecs for formats published by the Internet Engineering Task Force (IETF) as RFCs; e.g., RFC 8949 (CBOR),
+ * RFC 7541 (HPACK), RFC 9639 (FLAC), and RFC 9562 (UUID).
  *
  * @see <a href="https://www.rfc-editor.org/">RFC Editor</a>
  */

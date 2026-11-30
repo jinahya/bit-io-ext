@@ -267,8 +267,8 @@ final class DecimalDpdFormat {
         final int msd = msdAndTrailing[0].intValue();
         final int exponentMsbs = (int) (encodedExponent >> exponentContinuationSize);
         final int combination = msd < 8
-                                ? (exponentMsbs << 3) | msd
-                                : (3 << 3) | (exponentMsbs << 1) | (msd & 1);
+                ? (exponentMsbs << 3) | msd
+                : (3 << 3) | (exponentMsbs << 1) | (msd & 1);
         output.writeBoolean(value.isNegative());
         output.writeUnsignedInt(COMBINATION_SIZE, combination);
         output.writeUnsignedInt(exponentContinuationSize,

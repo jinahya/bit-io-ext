@@ -1,7 +1,6 @@
 /**
- * Defines codecs for formats published by the Institute of Electrical and Electronics Engineers (IEEE); e.g.,
- * the decimal interchange formats of IEEE 754, as publicly documented by the Decimal Arithmetic Encodings
- * specification.
+ * Defines codecs for formats published by the Institute of Electrical and Electronics Engineers (IEEE); e.g., the
+ * decimal interchange formats of IEEE 754, as publicly documented by the Decimal Arithmetic Encodings specification.
  *
  * @see <a href="https://speleotrove.com/decimal/decbits.html">Decimal Arithmetic Encodings</a>
  */

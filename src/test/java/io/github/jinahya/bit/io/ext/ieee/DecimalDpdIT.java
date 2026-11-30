@@ -71,8 +71,10 @@ class DecimalDpdIT
             if (codec == null) {
                 continue;
             }
-            @SuppressWarnings("unchecked") final BitReader<Decimal> reader = (BitReader<Decimal>) codec;
-            @SuppressWarnings("unchecked") final BitWriter<Decimal> writer = (BitWriter<Decimal>) codec;
+            @SuppressWarnings("unchecked")
+            final BitReader<Decimal> reader = (BitReader<Decimal>) codec;
+            @SuppressWarnings("unchecked")
+            final BitWriter<Decimal> writer = (BitWriter<Decimal>) codec;
             int checked = 0;
             final BufferedReader lines = new BufferedReader(new InputStreamReader(entries, StandardCharsets.UTF_8));
             for (String line; (line = lines.readLine()) != null; ) {
