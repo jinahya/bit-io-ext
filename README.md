@@ -38,9 +38,19 @@ Add this module as a dependency. Check the [central](https://search.maven.org/se
 <dependency>
   <groupId>io.github.jinahya</groupId>
   <artifactId>bit-io-ext</artifactId>
+  <version>${bit-io-ext.version}</version>
 </dependency>
 ```
 
 See [bit-io](https://github.com/jinahya/bit-io) for the core reading/writing API, and the
 [Specifications](https://github.com/jinahya/bit-io-ext/wiki/Specifications) and
 [Recipes](https://github.com/jinahya/bit-io-ext/wiki/Recipes) wiki pages for more information.
+
+## Building
+
+Build with JDK 25 and Maven 3.9+ (or `./mvnw`). The jar targets Java 17; the tests compile with `--release 25`:
+
+```sh
+mvn verify                    # unit + integration tests; no access to external sites needed
+mvn -Plive-sources verify     # also checks test vectors against the live standards documents
+```

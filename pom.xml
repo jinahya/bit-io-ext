@@ -223,7 +223,7 @@
         <plugin>
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>versions-maven-plugin</artifactId>
-          <version>2.25.2</version>
+          <version>2.25.3</version>
         </plugin>
         <plugin>
           <groupId>org.jacoco</groupId>
@@ -247,7 +247,6 @@
           </execution>
         </executions>
         <configuration>
-          <exportScr>true</exportScr>
           <instructions>
             <_include>-bnd.bnd</_include>
           </instructions>
@@ -309,10 +308,6 @@
         <version>3.5.1</version>
         <configuration>
           <archive>
-            <!-- https://dzone.com/articles/automatic-module-name-calling-all-java-library-maintainers -->
-            <manifestEntries>
-              <Automatic-Module-Name>io.github.jinahya.bit.io.ext</Automatic-Module-Name>
-            </manifestEntries>
             <manifestFile>${project.build.outputDirectory}/META-INF/MANIFEST.MF</manifestFile>
           </archive>
         </configuration>
@@ -352,7 +347,7 @@
       <plugin>
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>license-maven-plugin</artifactId>
-        <version>2.9.0</version>
+        <version>2.10.0</version>
         <configuration>
           <licenseName>apache_v2</licenseName>
         </configuration>
