@@ -2,12 +2,13 @@
  * Defines extended bit-io readers and writers.
  *
  * <p>The filter types in this package add convenience factories on top of bit-io's filter reader and writer
- * abstractions.</p>
+ * abstractions. The subpackages hold codecs for standardized wire formats, grouped by the organization that publishes
+ * each specification: {@code ieee}, {@code ietf}, {@code itu}, {@code microsoft}, {@code mongodb}, {@code sqlite}, and
+ * {@code w3c}.</p>
  *
  * @author Jin Kwon &lt;onacit_at_gmail.com&gt;
  * @see io.github.jinahya.bit.io.ext.ExtendedFilterBitReader
  * @see io.github.jinahya.bit.io.ext.ExtendedFilterBitWriter
- * @see io.github.jinahya.bit.io.ext.miscellaneous
  */
 package io.github.jinahya.bit.io.ext;
 

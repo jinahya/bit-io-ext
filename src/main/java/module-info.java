@@ -7,7 +7,13 @@ module io.github.jinahya.bit.io.ext {
     requires transitive io.github.jinahya.bit.io;
 
     exports io.github.jinahya.bit.io.ext;
-    exports io.github.jinahya.bit.io.ext.miscellaneous;
+    exports io.github.jinahya.bit.io.ext.ieee;
+    exports io.github.jinahya.bit.io.ext.ietf;
+    exports io.github.jinahya.bit.io.ext.itu;
+    exports io.github.jinahya.bit.io.ext.microsoft;
+    exports io.github.jinahya.bit.io.ext.mongodb;
+    exports io.github.jinahya.bit.io.ext.sqlite;
+    exports io.github.jinahya.bit.io.ext.w3c;
 }
 
 /*-

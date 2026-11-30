@@ -5,16 +5,30 @@
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.jinahya/bit-io-ext)](https://central.sonatype.com/artifact/io.github.jinahya/bit-io-ext)
 [![javadoc](https://javadoc.io/badge2/io.github.jinahya/bit-io-ext/javadoc.svg)](https://javadoc.io/doc/io.github.jinahya/bit-io-ext)
 
-A thin extension on top of [bit-io](https://github.com/jinahya/bit-io), targeting Java 8+.
+Codecs for standardized wire formats, and other conveniences, on top of [bit-io](https://github.com/jinahya/bit-io).
+Requires **Java 17** or later.
 
-As of now, this module adds nothing to bit-io's core reading/writing model — it only layers a few conveniences on top of it:
+- `ExtendedFilterBitReader` / `ExtendedFilterBitWriter`: reader/writer filters with `mapping(...)` helpers.
+- Codecs, grouped by the organization that publishes each specification:
 
-- `ExtendedFilterBitReader` / `ExtendedFilterBitWriter` — extended reader/writer filters with `mapping(...)` helpers.
-- `io.github.jinahya.bit.io.ext.miscellaneous` codecs for `java.util.UUID`:
-  - `UuidRfc9562` — RFC 9562 canonical (big-endian) byte order.
-  - `MicrosoftGuid` — Microsoft GUID (mixed-endian) byte order.
+  | Package                              | Codecs                                                                        |
+  |--------------------------------------|-------------------------------------------------------------------------------|
+  | `io.github.jinahya.bit.io.ext.ieee`      | IEEE 754 decimal32/64/128 (DPD)                                               |
+  | `io.github.jinahya.bit.io.ext.ietf`      | CBOR integers and simple values, HPACK prefix integers, FLAC Rice, RFC 9562 UUID |
+  | `io.github.jinahya.bit.io.ext.itu`       | ASN.1 BER/DER (boolean, integer, length, OID, tag number), Exp-Golomb, JPEG-LS Golomb |
+  | `io.github.jinahya.bit.io.ext.microsoft` | Microsoft GUID, SQL Server `hierarchyid`                                      |
+  | `io.github.jinahya.bit.io.ext.mongodb`   | BSON Decimal128                                                               |
+  | `io.github.jinahya.bit.io.ext.sqlite`    | SQLite varint                                                                 |
+  | `io.github.jinahya.bit.io.ext.w3c`       | LEB128 (signed and unsigned)                                                  |
 
-  Each is just a `UUID` ↔ `byte[]` wrapper around the corresponding `…Bytes` codec (`UuidRfc9562Bytes` from bit-io, `MicrosoftGuidBytes` here); the actual bit-level I/O lives in bit-io.
+### Upgrading from bit-io 5.x
+
+These codecs were part of bit-io 5.x under `com.github.jinahya.bit.io.miscellaneous.*`. bit-io 6.0 removes them; add
+this module and change the imports from `com.github.jinahya.bit.io.miscellaneous.<org>` to
+`io.github.jinahya.bit.io.ext.<org>`. Class names and wire formats are unchanged.
+
+The 4.x classes in `io.github.jinahya.bit.io.ext.miscellaneous` (`UuidRfc9562`, `MicrosoftGuid`, `MicrosoftGuidBytes`)
+are now in `io.github.jinahya.bit.io.ext.ietf` and `io.github.jinahya.bit.io.ext.microsoft`.
 
 ## How to use?
 
